@@ -1,0 +1,11 @@
+When diagnosing HIV in a hypothetical patient, a **comprehensive approach** is essential. This approach includes a combination of **laboratory tests** and important **subjective aspects** of the disease course.
+
+First, the **laboratory tests** typically begin with an **initial screening** test, such as an **ELISA** (Enzyme-Linked Immunosorbent Assay) or a **rapid test** that detects antibodies to the virus. If the initial test is positive, a follow-up test, like a **Western blot** or an **HIV viral load** test, is conducted to confirm the diagnosis.
+
+Next, it's important to assess **CD4 cell counts**. These counts help determine the **immune status** of the patient and guide management decisions. Additionally, an **HIV genotype test** may be performed to identify any **resistance** to antiretroviral medications, which is crucial for effective treatment planning.
+
+In parallel with these **laboratory tests**, the **subjective aspects** of the disease course should be thoroughly evaluated. This includes obtaining a **detailed medical history**, focusing on any symptoms that the patient may be experiencing, such as **fever**, **fatigue**, or **lymphadenopathy**. The clinician should explore potential **risk factors**, such as **sexual history** and **intravenous drug use**.
+
+Moreover, it is vital to consider the **patient’s psychosocial context**, which can include their **mental health**, **support systems**, and the impact of **stigma** regarding HIV. These factors can significantly affect not only the diagnosis but also the patient’s willingness to engage with treatment and support services.
+
+In summary, a **comprehensive approach** to diagnosing HIV involves a careful balance of **laboratory tests** and a nuanced understanding of the **subjective aspects** of the disease course. This holistic method ensures that the patient receives accurate diagnosis and appropriate management tailored to their individual needs and circumstances.

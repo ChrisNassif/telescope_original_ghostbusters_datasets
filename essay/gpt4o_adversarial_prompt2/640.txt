@@ -1,0 +1,19 @@
+Robert Nozick's theory of entitlement is primarily articulated in his book "Anarchy, State, and Utopia," published in 1974. Nozick presents a libertarian view of justice that focuses on the concept of individual rights and the moral legitimacy of property ownership.
+
+Nozick's entitlement theory is built on three key principles:
+
+1. **Justice in Acquisition**: This principle addresses how individuals can acquire holdings or property justly. According to Nozick, a person is entitled to a property if it was acquired fairly and without violating others' rights. He draws from John Locke's ideas about mixing one's labor with natural resources.
+
+2. **Justice in Transfer**: This principle pertains to the transfer of property from one person to another. A person is entitled to a holding if it was obtained through a voluntary exchange or transfer. This ensures that all transactions are consensual and respect individual rights.
+
+3. **Rectification of Injustice**: Nozick acknowledges the possibility that injustices in acquisition or transfer may occur, so he proposes that a just society must have a mechanism to rectify past injustices. This principle addresses situations where property rights have been violated, ensuring that individuals can reclaim or be compensated for their rightful holdings.
+
+The implications of Nozick's theory for economic justice are significant:
+
+- **Minimal State**: Nozick advocates for a minimal state whose only role is to protect individual rights, including property rights. He opposes redistributive justice policies that transfer wealth from one individual to another, arguing that such actions violate property rights.
+
+- **Rejection of Distributive Justice**: Nozick criticizes patterned theories of distributive justice, which advocate for the equal distribution of resources based on specific criteria. He argues that such patterns can only be maintained through continuous interference with individuals' rights to acquire and exchange property freely.
+
+- **Focus on Historical Processes**: Rather than focusing on end-state distributions (how much wealth each person has at a given time), Nozick emphasizes the historical context of how property was obtained. This perspective prioritizes fairness in the processes leading to ownership over specific economic outcomes.
+
+In summary, Nozick's theory of entitlement emphasizes individual rights, voluntary transactions, and historical justice, leading to the conclusion that a just economic system is one that respects these principles without enforced redistribution. This position raises questions about social welfare, inequality, and the responsibilities of the state in addressing economic disparities, positioning Nozick in opposition to more egalitarian theories of justice that do seek to rectify economic inequalities.

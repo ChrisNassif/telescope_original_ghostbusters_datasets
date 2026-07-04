@@ -1,0 +1,25 @@
+In chemical reactions, we can focus on three important concepts: **initial reaction rate**, **instantaneous rate**, and **average rate**. Each of these rates helps us understand how the concentration of reactants or products changes over time, specifically in terms of **moles per liter**.
+
+1. **Initial Reaction Rate**: The initial reaction rate is the rate of a reaction at the very beginning, typically measured at time zero. It reflects how fast the reactants are being converted into products immediately after the reaction begins. This rate can often be determined from concentration changes using **moles per liter** measurements taken at very short time intervals, right at the start.
+
+2. **Instantaneous Rate**: The instantaneous rate is the rate of reaction at a specific moment in time. It can be found using the slope of a tangent line to the concentration vs. time graph at that specific time point. Similar to the initial rate, the instantaneous rate gives insight into how concentrations (moles per liter) change over a tiny interval of time.
+
+3. **Average Rate**: The average rate of a reaction is calculated over a specific time interval. It is determined by taking the change in concentration (in moles per liter) of a reactant or product divided by the time interval over which that change occurs. This gives a broader view of how the reaction progresses over that time.
+
+The relationships between these rates and concentration can be visualized using graphs:
+
+- A **concentration vs. time graph** plots concentration (in moles per liter) on the y-axis and time on the x-axis. 
+- The **initial rate** can be observed as the slope of the tangent at the start of the reaction.
+- The **instantaneous rate** at any time can be similarly measured using the slope of the tangent at that specific point.
+- The **average rate** is represented by the slope of the secant line connecting two points on the curve over a time interval.
+
+To find these rates through calculations:
+- For the **initial rate**, measure the concentration at time zero and a tiny time later and calculate the change.
+- For the **instantaneous rate**, take the derivative of concentration with respect to time at a particular moment.
+- For the **average rate**, use the formula: 
+  \[
+  \text{Average Rate} = \frac{\Delta [\text{C}]}{\Delta t}
+  \]
+  where \(\Delta [\text{C}]\) is the change in concentration (in moles per liter) and \(\Delta t\) is the time interval. 
+
+Thus, initial, instantaneous, and average rates work together to provide a fuller understanding of how the concentration of reactants and products changes over time during chemical reactions.

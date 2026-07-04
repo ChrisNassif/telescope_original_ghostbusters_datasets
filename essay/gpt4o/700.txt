@@ -1,0 +1,19 @@
+To provide an accurate response about the methods used to select the sample population for a specific research study, I would need more details about the study in question. However, I can outline common methods used in research to select sample populations, which include:
+
+1. **Random Sampling**: Participants are selected randomly from a larger population, ensuring that each individual has an equal chance of being chosen. This method helps to minimize bias.
+
+2. **Stratified Sampling**: The population is divided into subgroups (strata) based on specific characteristics (e.g., age, gender, income). Then, random samples are drawn from each subgroup to ensure representation.
+
+3. **Systematic Sampling**: Researchers select every nth individual from a list of the population. This method requires an ordered list and a defined sampling interval.
+
+4. **Cluster Sampling**: The population is divided into clusters (often geographically), and entire clusters are randomly selected. This method can be more practical and cost-effective for large populations.
+
+5. **Convenience Sampling**: Participants are selected based on their availability and willingness to participate. This non-random method is easy to implement but can introduce bias.
+
+6. **Purposive Sampling**: Researchers select participants based on specific characteristics or criteria relevant to the study, targeting individuals who are likely to provide valuable data.
+
+7. **Snowball Sampling**: Existing study participants recruit additional participants from their networks. This method is often used for hard-to-reach populations.
+
+8. **Quota Sampling**: Researchers ensure that certain characteristics are represented in the sample by setting quotas for different segments of the population.
+
+If you can provide the specific study or context, I can give a more tailored response regarding the sampling methods used.

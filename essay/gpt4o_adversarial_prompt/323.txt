@@ -1,0 +1,5 @@
+The potential consequences of using artificial intelligence in the candidate selection process are significant and multifaceted. One major consequence is **manipulation**—candidates may learn to **manipulate** the AI systems to their advantage, which can undermine the fairness of the selection process. 
+
+Additionally, there are serious **concerns** about **discrimination**. AI systems can unintentionally perpetuate **biases** present in the data they are trained on, leading to discriminatory outcomes against certain groups. This raises ethical questions about **equity** and **inclusivity** in hiring. 
+
+Furthermore, the influence of **third-party providers** can complicate the process. These providers often have proprietary algorithms that are not transparent, leading to potential **accountability** issues and a lack of understanding of how decisions are made. This combination of **manipulation**, **discrimination**, and **third-party** influence creates a landscape where the integrity of the selection process may be compromised, necessitating careful consideration and oversight.

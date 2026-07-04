@@ -1,0 +1,16 @@
+Mnemonic devices can significantly aid in understanding and remembering the concepts of debit and credit in accounting. By creating memorable phrases or associations, these devices help solidify the definitions and applications of debits and credits.
+
+For instance, one common mnemonic is **"DEALER"**. This stands for:
+
+- **D**: Dividends
+- **E**: Expenses
+- **A**: Assets
+- **L**: Liabilities
+- **E**: Equity
+- **R**: Revenue
+
+This acronym highlights that **Debits** increase **Dividends**, **Expenses**, and **Assets** while **Credits** increase **Liabilities**, **Equity**, and **Revenue**.
+
+Another useful mnemonic is **"DEBIT is LEFT"** and **"CREDIT is RIGHT."** This helps remember the position of debits and credits on accounting ledgers: debits are always on the left side, while credits are on the right side.
+
+By using mnemonics like **"DEALER"** and the associations of left and right, learners can reinforce their understanding of **debits** and **credits**, making it easier to remember which side increases or decreases specific accounts. This clarity helps avoid confusion and fosters a strong foundation in accounting principles. Thus, mnemonic devices effectively enhance understanding and retention of the key concepts in accounting.

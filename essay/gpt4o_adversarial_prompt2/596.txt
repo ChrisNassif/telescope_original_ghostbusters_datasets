@@ -1,0 +1,17 @@
+Test reliability refers to the consistency and stability of test scores over time or across different conditions. It indicates the extent to which a test produces the same results under repeated applications, assuming that what is being measured remains unchanged. High reliability suggests that the variance in scores is largely due to the actual differences among test-takers rather than fluctuations caused by random errors.
+
+Random errors are unpredictable fluctuations that can affect test scores. These errors can arise from various sources, such as slight variations in testing conditions, individual mood or health on the day of the test, or even the interpretation of ambiguous questions by respondents. Random errors can obscure the true performance of the test-takers and can lead to inconsistencies in score outcomes.
+
+There are several types of errors that can occur in testing:
+
+1. **Measurement Error**: This refers to the discrepancies between observed scores and the true scores. It can be caused by both random errors and systematic errors.
+
+2. **Random Error**: As mentioned, these are unpredictable variations that can lead to fluctuations in test results. They are not consistent and can occur due to external factors.
+
+3. **Systematic Error**: Unlike random errors, systematic errors are consistent and predictable. They can arise from biases in the test design, administration process, or scoring. For example, if a test consistently favors a specific demographic group due to biased wording, this would be a systematic error.
+
+4. **Test Administration Error**: This can occur when the test is not administered under standard conditions, such as a noisy environment or lack of proper instructions, affecting the performance of the test-takers.
+
+5. **Scoring Error**: These occur during the evaluation of responses. They might be due to misunderstanding of scoring criteria or human biases in interpretation.
+
+In summary, test reliability is closely related to random errors, as maintaining high reliability involves minimizing the influence of these unpredictable fluctuations. Understanding the types of errors that can occur helps in improving the design, administration, and interpretation of tests, thereby enhancing their reliability.

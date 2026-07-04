@@ -1,0 +1,53 @@
+### Lung Cancer: Symptoms, Causes, Treatment Options, and Prevalence
+
+Lung cancer is a leading cause of cancer-related mortality worldwide, particularly in the United States. With its various symptoms, contributing factors, and available treatment options, an in-depth understanding of lung cancer is critical for awareness, early detection, and effective intervention.
+
+#### Symptoms 
+
+Symptoms of lung cancer often manifest in consistent patterns, although they can vary greatly depending on cancer type, stage, and individual physiology. Common initial symptoms include:
+- **Persistent cough**: A cough that does not go away or worsens over time.
+- **Chest pain**: Discomfort or pain in the chest, which can sometimes mimic the sensations associated with respiratory infections or heart disease.
+- **Shortness of breath**: Difficulty in breathing due to blocked airways or fluid accumulation.
+- **Weight loss**: Unintentional weight loss often accompanies serious health issues, including cancer. 
+- **Fatigue**: Persistent tiredness that is not relieved by rest.
+  
+There are also systemic symptoms, such as fever and symptoms resulting from metastasis (e.g., bone pain, neurological symptoms), indicating the disease has progressed.
+
+#### Causes and Risk Factors
+
+The etiology of lung cancer is multifaceted, with several known risk factors contributing to its development. The most significant cause of lung cancer is tobacco smoking, responsible for approximately 85% of cases (U.S. Department of Health and Human Services, 2014). Categories of smoking, such as active smoking and secondhand exposure, are both avenues for tobacco-related carcinogens to affect lung tissue.
+
+Other risk factors include:
+- **Radon exposure**: Radon is a naturally occurring radioactive gas that can accumulate in homes and buildings.
+- **Asbestos**: Exposure to asbestos fibers can significantly increase lung cancer risk, particularly in conjunction with smoking.
+- **Air pollution**: Recent studies indicate that long-term exposure to polluted air can contribute to the onset and progression of lung cancer (Branford, S. et al., 2020). 
+- **Family history**: Genetics can also play a role, as lung cancer risk is increased in families with a history of cancer. 
+
+Age is another crucial factor; risk increases significantly after age 65, as the body's ability to repair cellular damage declines over time.
+
+#### Prevalence
+
+In the United States, lung cancer is the second most common cancer (after skin cancer) and the leading cause of cancer death among both men and women. According to the American Cancer Society (2023), approximately 238,340 new cases of lung cancer are expected to be diagnosed in 2023, with around 127,070 deaths. The overall survival rate remains low, underscoring the urgent need for focused public health initiatives aimed at prevention, early detection, and research.
+
+#### Treatment Options
+
+The choice of treatment for lung cancer is contingent upon the cancer's type (non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC)), stage, and the overall health of the patient. Treatment modalities include:
+
+1. **Surgery**: This is often the first line of treatment if the cancer is detected early and is localized. Procedures can include lobectomy (removal of the lobe of the lung), pneumonectomy (removal of an entire lung), or segmentectomy (removal of a segment of the lung).
+   
+2. **Radiation therapy**: High-energy rays can target tumor cells; this may be performed pre-operatively, post-operatively, or as primary treatment in patients who cannot undergo surgery.
+
+3. **Chemotherapy**: Systemic use of cytotoxic agents to eradicate cancer cells is common, especially for SCLC and metastatic NSCLC. However, combination therapies have become more common, targeting personalized genomic markers.
+
+4. **Targeted Therapy**: For specific types of lung cancer with identifiable molecular targets (e.g., mutations in EGFR or ALK), targeted therapies have shown to improve outcomes.
+
+5. **Immunotherapy**: Harnessing the immune system to fight cancer represents a promising area of treatment. Agents such as pembrolizumab and nivolumab target checkpoint inhibitors and have resulted in substantial advancements in care for advanced lung cancer. 
+
+#### Conclusion
+
+Lung cancer poses a significant public health challenge in the United States, with deeply entrenched risk factors from tobacco use and environmental exposures. Awareness of its multifaceted symptoms can prompt early investigation and potentially lead to interventions that can substantially enhance prognoses. Despite advancements in treatment modalities and a significant focus on research efforts, lung cancer continues to claim many lives. A concerted effort at public health awareness, prevention strategies, and innovative research is paramount to reducing the burden of this deadly disease. 
+
+### References
+- U.S. Department of Health and Human Services. (2014). The Health Consequences of Smoking—50 Years of Progress: A Report of the Surgeon General.
+- Branford, S., et al. (2020). Air Pollution and Lung Cancer - An Update. *Cancer Journal*.
+- American Cancer Society. (2023). Lung Cancer Facts & Figures 2023-2025.

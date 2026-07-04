@@ -1,0 +1,20 @@
+Type 1 and Type 2 diabetes have distinct core mechanisms and symptoms, as well as recommended dietary and medication regimens for management.
+
+**Core Mechanisms:**
+- **Type 1 Diabetes**: This is an autoimmune condition where the immune system attacks insulin-producing beta cells in the pancreas, leading to little or no insulin production. Core mechanisms include autoimmunity and absolute insulin deficiency.
+- **Type 2 Diabetes**: This condition is characterized by insulin resistance, where the body’s cells do not respond effectively to insulin, combined with a relative insulin deficiency. Core mechanisms involve insulin resistance, beta cell dysfunction, and genetic factors.
+
+**Symptoms:**
+- **Common Symptoms for Both**: Increased thirst, frequent urination, extreme hunger, fatigue, blurred vision.
+- **Type 1**: Symptoms may develop quickly, often in childhood or adolescence.
+- **Type 2**: Symptoms usually develop gradually, often in adults, and may go unnoticed for years.
+
+**Recommended Dietary Regimens:**
+- **Type 1 Diabetes**: A balanced diet with a focus on carbohydrate counting to match insulin levels. Regular meal timing is essential, along with adequate intake of proteins and fats. Monitoring blood sugar levels is crucial for insulin management.
+- **Type 2 Diabetes**: Emphasis on a well-rounded diet that includes whole grains, lean proteins, healthy fats, and plenty of fruits and vegetables. Reducing processed sugars and maintaining a calorie-controlled diet can help improve insulin sensitivity.
+
+**Medication Regimens:**
+- **Type 1 Diabetes**: Patients require exogenous insulin therapy, which can be administered via multiple daily injections or an insulin pump. Continuous glucose monitoring (CGM) may also be recommended.
+- **Type 2 Diabetes**: Management may start with lifestyle modifications. If necessary, medications may include metformin, sulfonylureas, or GLP-1 receptor agonists, among others. Insulin may be used if blood glucose levels remain uncontrolled.
+
+In summary, understanding the core mechanisms and symptoms of Type 1 and Type 2 diabetes is fundamental, along with following appropriate dietary and medication regimens tailored for effective management.

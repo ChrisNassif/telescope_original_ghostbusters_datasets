@@ -1,0 +1,9 @@
+Here is a rating scale based on your provided options for evaluating the experience of anxiety manifestations, such as fear, anger, and irritability:
+
+- Never
+- Sometimes
+- Often
+- Very often
+- Constantly
+
+Please select the option that best reflects your experiences.

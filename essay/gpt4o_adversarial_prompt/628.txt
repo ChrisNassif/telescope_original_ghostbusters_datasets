@@ -1,0 +1,9 @@
+Please rate your experiences according to the given options:
+
+1. Never
+2. Sometimes
+3. Often
+4. Very often
+5. Constantly
+
+How often do you experience manifestations of anxiety, including fear, anger, and irritability? Please choose from the list above: never, sometimes, often, very often, constantly.

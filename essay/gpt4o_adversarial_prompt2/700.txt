@@ -1,0 +1,15 @@
+The sample population for the research study was selected using several methods, which may include:
+
+1. **Random Sampling**: Participants were chosen randomly from a larger population to ensure that every individual had an equal chance of being selected, minimizing bias.
+
+2. **Stratified Sampling**: The population was divided into subgroups or strata based on specific characteristics, such as age, gender, or socioeconomic status, and samples were drawn from each stratum to represent the diversity within the population.
+
+3. **Purposive Sampling**: Researchers targeted specific individuals or groups that possess particular characteristics relevant to the study, ensuring that the sample meets the research objectives.
+
+4. **Convenience Sampling**: The sample was selected based on accessibility and availability, often resulting in a sample that is convenient for the researchers, although this may introduce bias.
+
+5. **Quota Sampling**: Researchers ensured that specific quotas were met within the sample, matching the proportions of certain characteristics as found in the larger population (e.g., ensuring equal representation of different age groups).
+
+6. **Cluster Sampling**: The population was divided into clusters or groups, and entire clusters were randomly selected to be included in the sample, making data collection more manageable.
+
+These methods help to ensure that the sample population is representative of the broader population, which is critical for the validity and reliability of the research findings.

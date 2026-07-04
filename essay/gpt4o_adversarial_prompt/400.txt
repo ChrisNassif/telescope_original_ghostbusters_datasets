@@ -1,0 +1,9 @@
+The CALM Act, or the Commercial Advertisement Loudness Mitigation Act, enacted in 2012, has aimed to regulate the volume of commercials on television. The primary goal was to ensure that commercials were not excessively louder than the programming that preceded them. 
+
+To a large extent, the CALM Act has been effective in reducing the volume discrepancies between programming and commercials. The Federal Communications Commission (FCC) set standards that require advertisements to adhere to the same loudness levels as the shows they accompany. This regulatory framework has led to a perceptible decrease in user complaints about sudden volume spikes during commercial breaks.
+
+However, there are limitations to the effectiveness of the CALM Act. One significant limitation is the implementation and compliance aspect; not all networks and advertisers may adhere strictly to the regulations. Technical challenges exist; some advertisers might exploit loopholes or ambiguities in the law regarding how loudness is measured. This creates inconsistency in enforcement and compliance across different networks.
+
+Additionally, during the COVID-19 pandemic, there was an increase in viewer complaints regarding loud commercials. This spike can be attributed to several factors, including more people watching television, changes in advertising strategies, and a reliance on different advertising methods that may not fully comply with the CALM Act. Advertisers have used tactics like “dynamic ad insertion” or changes in content and format that allow for fluctuations in perceived loudness without technically violating regulations. 
+
+In summary, while the CALM Act has made strides in regulating commercial volume on television, its effectiveness is curtailed by compliance issues, technical loopholes, and adaptive advertising strategies that have emerged, particularly highlighted during the pandemic.

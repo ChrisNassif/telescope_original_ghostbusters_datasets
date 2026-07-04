@@ -1,0 +1,15 @@
+Using Net Present Value (NPV) as an investment criterion has several advantages compared to other criteria. 
+
+1. **Cash Flow Focus**: NPV emphasizes cash flows, focusing on actual money, actual cash. This provides a clearer picture of the economic value of an investment.
+
+2. **Time Value of Money**: NPV incorporates the time value of money, recognizing that a dollar today is worth more than a dollar in the future. This reflects reality, reality of interest rates, inflation.
+
+3. **Objective Decision Making**: NPV yields a specific dollar amount, allowing for objective, objective decision making. It avoids ambiguity, clearly indicating if an investment adds value.
+
+4. **Risk Assessment**: NPV can be adjusted for risk by altering discount rates. This allows for a tailored analysis, tailored to the specific risk profile of the investment.
+
+5. **Comparative Analysis**: NPV enables direct comparison between different projects or investments, easy comparison, providing a clear basis for choosing the best option.
+
+6. **Maximize Wealth**: NPV aims to maximize shareholder wealth, wealth creation is the ultimate goal for corporate investment decisions.
+
+Overall, NPV is a powerful tool, a powerful tool for investment analysis that includes key financial principles, unambiguous measures of value, and a focus on future cash generation.

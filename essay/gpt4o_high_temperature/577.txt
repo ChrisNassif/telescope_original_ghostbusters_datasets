@@ -1,0 +1,33 @@
+Sociology contributes significantly to understanding the connection between race and health disparities by providing a framework for analyzing the social determinants of health, developing nuanced definitions of race, and exploring the environmental context in which individuals live, work, and seek healthcare. Recognizing race as a socially constructed category is essential in understanding how systemic factors affect health outcomes.
+
+### Development of a Working Definition of Race
+
+1. **Social Construction of Race**:
+   In sociology, race is often understood as a social construct rather than a strictly biological category. This means that societal norms, stereotypes, and institutional practices influence how different racial groups experience and perceive health.
+
+   - **Hummer (1996)** argues that mortality patterns and health outcomes cannot be solely attributed to genetic differences but must consider socio-economic status, access to healthcare, stress from racial stigma, and other factors. Hummer emphasizes that definitions of race are shaped by historical contexts and societal structures, affecting health outcomes for different racial groups.
+
+2. **Race and Agency**:
+   The understanding of race impacts the agency of individuals within their community contexts. Societal definitions of race can dictate resource allocation, engagement with healthcare systems, and community support structures.
+
+### Examination of the Environmental Context of Health
+
+1. **Environmental Influences**:
+   Sociology facilitates the study of how environmental contexts, including urban design, income inequality, and exposure to environmental toxins, affect health. Racial minorities often live in environments with fewer health resources and greater exposure to pollutants.
+
+   - **Kwate (2008)** illustrates this by examining how predominantly Black neighborhoods are often associated with limited access to healthy foods and safe spaces for exercise, resulting in higher rates of obesity and related health issues. Kwate showcases how racial residential segregation not only affects social networks but also shapes the health environment.
+
+2. **Access to Healthcare**:
+   Both Hummer and Kwate underscore the importance of access to healthcare services as a key factor in health disparities. Historical injustices, including redlining and discriminatory healthcare practices, shape the current realities of healthcare for different racial groups.
+
+   - Hummer notes that Black and Hispanic populations often face barriers such as lack of insurance, thus limiting their ability to seek preventive care and receive appropriate treatments, leading to apparent health disparities.
+
+### Illustrating Specific Examples
+
+- **Hummer (1996)** used quantitative measures to analyze mortality rates and looked at how race intersects with socioeconomic status. His findings show that health outcomes differ vastly across racial lines, further confirming that health disparities are linked to variables beyond biological race, such as social inequities and community resources.
+
+- **Kwate (2008)** conducted qualitative studies that revealed the lived experiences of Black individuals regarding access to healthy food options and how local environments can significantly impact their overall health. Her examination of food deserts illustrates that the racial composition of neighborhoods directly correlates with health behaviors and outcomes.
+
+### Conclusion
+
+In summary, sociology provides a critical lens through which to examine the complicated relationship between race and health disparities by developing a comprehensive understanding of social constructs, environmental contexts, and access to resources. Studies like those by Hummer and Kwate help to illuminate how these factors combine to perpetuate health inequities within racial groups. Through this sociological perspective, policymakers and public health professionals can better address the foundational issues that create and sustain these disparities.

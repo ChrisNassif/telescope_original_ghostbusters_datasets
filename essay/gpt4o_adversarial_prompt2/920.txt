@@ -1,0 +1,19 @@
+The synthesis of serotonin, dopamine, and norepinephrine involves a series of biochemical reactions, each commencing with specific precursor substances. Below is a detailed overview of the processes involved in the synthesis of each neurotransmitter.
+
+### Serotonin Synthesis
+1. **Precursor**: The synthesis of serotonin begins with the amino acid **tryptophan**.
+2. **Hydroxylation**: Tryptophan is first hydroxylated by the enzyme **tryptophan hydroxylase**, converting it to **5-hydroxytryptophan (5-HTP)**.
+3. **Decarboxylation**: The 5-HTP is then decarboxylated by the enzyme **aromatic L-amino acid decarboxylase (AAAD)**, resulting in the formation of **serotonin (5-HT)**.
+
+### Dopamine Synthesis
+1. **Precursor**: Dopamine is synthesized from the amino acid **tyrosine**.
+2. **Hydroxylation**: Tyrosine is first converted to **L-DOPA** (dihydroxyphenylalanine) by the enzyme **tyrosine hydroxylase**.
+3. **Decarboxylation**: L-DOPA is subsequently decarboxylated by the enzyme **aromatic L-amino acid decarboxylase (AAAD)**, producing **dopamine**.
+
+### Norepinephrine Synthesis
+1. **Precursor**: The synthesis of norepinephrine begins with dopamine, the product of its precursor, L-DOPA.
+2. **Hydroxylation**: Dopamine is converted to **norepinephrine** through a hydroxylation reaction. This step is catalyzed by the enzyme **dopamine β-hydroxylase**, which adds a hydroxyl group to the β-carbon of the dopamine molecule.
+3. **Final Product**: The final product of this reaction is **norepinephrine** (noradrenaline).
+
+### Summary
+To summarize, the synthesis of these neurotransmitters involves specific precursor amino acids and a sequence of enzymatic reactions leading to their final forms: serotonin is derived from tryptophan, dopamine from tyrosine, and norepinephrine from dopamine. Each step is critical for the production of these vital neurotransmitters, which play significant roles in mood regulation, reward processing, and the autonomic response, respectively.

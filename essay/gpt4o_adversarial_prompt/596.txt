@@ -1,0 +1,15 @@
+Test reliability refers to the consistency and stability of test results over time. It measures the extent to which a test yields the same results under consistent conditions. High test reliability indicates that the test produces stable results, while low reliability suggests that results may vary due to various factors. 
+
+Reliability is closely linked to random errors, which are unpredictable fluctuations that can affect test scores. Random errors can arise from a variety of sources, such as environmental conditions, test-taker fatigue, or differences in how questions are interpreted. These unpredictable influences can cause scores to vary, undermining reliability.
+
+There are several types of errors that can occur in testing, including:
+
+1. **Random Errors**: These are statistical fluctuations that occur due to unpredictable influences. They can affect any test score, making it higher or lower than it should be.
+
+2. **Systematic Errors**: Unlike random errors, systematic errors lead to consistent discrepancies. These might result from flaws in the test design, bias in scoring, or differences in administration that systematically affect certain groups.
+
+3. **Measurement Errors**: These errors occur when there is a mismatch between the test score and the true score. Measurement errors can arise from both random and systematic sources, impacting overall reliability.
+
+4. **Construct Validity Errors**: These occur when the test does not accurately measure the underlying concept it is intended to assess, leading to unreliable results.
+
+In summary, test reliability is critical for ensuring that test scores are consistent and accurate, while random errors can significantly affect the reliability of those scores. Understanding the various types of errors—random, systematic, measurement, and construct validity errors—helps improve the reliability and validity of testing instruments.

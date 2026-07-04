@@ -1,0 +1,11 @@
+Robert Nozick's theory of entitlement is a key aspect of his libertarian framework, particularly articulated in his work "Anarchy, State, and Utopia." The theory consists of three main principles: the principle of justice in acquisition, the principle of justice in transfer, and the principle of rectification of injustice.
+
+1. **Justice in Acquisition**: This principle addresses how individuals can acquire holdings or property in a just manner. According to Nozick, a person is entitled to a property if they acquire it justly, meaning that they can claim ownership of unowned goods through mixing their labor with them or through other fair means.
+
+2. **Justice in Transfer**: This principle concerns how holdings can be transferred from one individual to another. A person is entitled to their holdings if they were acquired through voluntary transfer, such as buying or gifting. This emphasizes the importance of consent in economic transactions.
+
+3. **Rectification of Injustice**: This principle outlines the need to rectify past injustices in acquisition or transfer. If someone has been wrongfully deprived of their holdings, there should be a way to address and rectify that wrong.
+
+The implications of Nozick's theory for economic justice highlight a strong opposition to redistributive justice. Nozick argues that as long as acquisitions and transfers are just, any resulting inequalities are also just. His stance implies that government intervention, particularly in terms of wealth redistribution, is unjust if it takes holdings from one person to give to another, regardless of the overall societal impact. 
+
+In summary, Nozick's theory of entitlement emphasizes **just acquisition**, **just transfer**, and **rectification of injustice**. It argues against **redistribution**, asserting that economic inequalities resulting from legitimate transactions are justified. This deeply influences contemporary debates on economic justice and the role of the state in wealth distribution.

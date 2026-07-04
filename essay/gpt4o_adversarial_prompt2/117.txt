@@ -1,0 +1,18 @@
+To analyze the impact of currency exchange on the profitability of our company’s trade in Malaysia, it is essential to evaluate three distinct scenarios: adjusting for currency fluctuations, utilizing a fixed exchange rate stipulated in the contract, and circumventing currency exchange by acquiring raw materials in Malaysian Ringgit (MYR). 
+
+### Scenario Analysis
+
+1. **Adjusting for Currency Fluctuations:**
+   In this scenario, the company actively monitors exchange rates and adjusts its pricing or purchasing strategies accordingly. While this approach potentially allows the firm to capitalize on favorable exchange rates, it also exposes the business to the risks associated with volatility in currency prices. In the short term, fluctuations may lead to increased costs if the MYR depreciates against our operational currency. In the long term, this scenario could require additional resources for monitoring and may disrupt budget forecasting and financial stability.
+
+2. **Using a Fixed Rate Mentioned in the Contract:**
+   By applying a fixed exchange rate as established in contracts, the company gains predictability in costs and revenue. This method protects against sudden currency fluctuations, enabling better financial planning and stability over time. In the short term, fixed rates may result in missing out on favorable rates if the market shifts. However, in the long run, the stability provided by a fixed rate can maintain consistent margins and protect profit levels, making it easier to manage cash flow and investments.
+
+3. **Avoiding Currency Exchange by Purchasing Raw Materials in MYR:**
+   This scenario eliminates reliance on fluctuating exchange rates altogether by buying raw materials in MYR. In the short term, this could mitigate currency risk and simplify transactions. However, this approach may limit flexibility in sourcing materials and may expose the company to local market variations in prices and availability. In the long term, while it may stabilize costs against currency fluctuations, it could also inhibit competitiveness if MYR prices rise significantly beyond what would be paid in a stronger currency environment.
+
+### Recommendation
+
+Considering both the short-term and long-term perspectives, using a fixed rate outlined in the contract appears to be the most viable and profitable option for our firm. This strategy balances the need for financial predictability with the security of protecting profits against currency fluctuations. While it does not allow for capitalizing on favorable market changes, the reliability it offers in planning and forecasting outweighs the potential short-term gains from direct currency adjustment or purchasing solely in MYR. 
+
+In conclusion, securing a fixed exchange rate fosters greater confidence in financial operations, reduces exposure to volatility, and aligns with a strategic focus on sustainable profitability in Malaysia’s dynamic market.

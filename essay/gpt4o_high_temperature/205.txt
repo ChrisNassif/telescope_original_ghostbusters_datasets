@@ -1,0 +1,15 @@
+In the case of Trans World Airlines, Inc. v. Hardison, the U.S. Court of Appeals addressed an important issue regarding employee religious accommodations under Title VII of the Civil Rights Act. The case involved Harold Hardison, a Seventh-day Adventist who requested not to work on Saturdays due to his religious beliefs. Trans World Airlines, Inc. (TWA) argued that accommodating his request would impose an undue hardship on their operations.
+
+The court considered various alternatives that might allow TWA to accommodate Hardison's religious observance without causing undue hardship:
+
+1. **Changing Work Schedules**: The court discussed the possibility that TWA could create a rotating schedule that would allow Hardison to not be scheduled on Saturdays. However, the airline contended that altering schedules would interfere with operational needs and policies, such as seniority rules.
+
+2. **Utilizing Other Employees**: Another suggested alternative was to let other employees voluntarily switch shifts or cover for Hardison. However, this could become impractical and might not guarantee adequate coverage due to the variable nature of attendance and the potential resentment among employees required to take on additional burdens.
+
+3. **Hiring a Replacement**: The court also considered the feasibility of hiring another worker to fill Hardison's role specifically on Saturdays. TWA argued that this would not be feasible due to costs and the additional complexity it would introduce.
+
+While these alternatives might appear workable on the surface, the court ultimately ruled that, based on TWA's operational situation, accommodating Hardison would indeed lead to undue hardship. This was primarily because TWA's business model depended on strict scheduling and adherence to employee availability.
+
+Regarding the question of fairness in granting Hardison special treatment, it boils down to a matter of balance between the rights of the individual and the operational needs of the airline. From a fairness perspective, supporting individual religious rights is crucial, but it becomes complicated when those rights potentially disrupt established organizational frameworks or lead to inequalities among other employees who may also seek similar accommodations.
+
+Conclusively, while the court had idealistic views of what might satisfy both parties, the practicality of the airline industry’s operations and the potential ill effects on overall employee morale and business efficacy led to the conclusion that current non-accommodation was justified. Thus, there’s a tension between ethical considerations around fairness and equitable treatment versus pragmatic operational realities in businesses.

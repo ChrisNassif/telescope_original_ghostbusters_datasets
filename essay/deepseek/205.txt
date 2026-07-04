@@ -1,0 +1,19 @@
+In *Trans World Airlines, Inc. v. Hardison* (1977), the U.S. Supreme Court addressed the conflict between an employer's operational needs and an employee's religious practices under Title VII of the Civil Rights Act of 1964. Larry Hardison, an employee of TWA, requested a schedule accommodation to observe his Sabbath, which conflicted with his assigned work hours. The Court ruled that TWA was not required to accommodate Hardison if doing so would impose an undue hardship on the business. However, the Court of Appeals had suggested several alternatives for accommodating Hardison, which the Supreme Court ultimately found unviable. Below is a discussion of these alternatives and why they were not considered sustainable:
+
+### Suggested Alternatives by the Court of Appeals:
+1. **Shift Swaps**: The Court of Appeals proposed that TWA could facilitate voluntary shift swaps among employees to accommodate Hardison's religious observance.
+2. **Use of a Relief Worker**: It was suggested that TWA could hire a part-time or relief worker to cover Hardison's shifts on his Sabbath.
+3. **Job Reassignment**: The court considered the possibility of reassigning Hardison to a different position that did not require work on his Sabbath.
+4. **Unpaid Leave**: Another proposed solution was to allow Hardison to take unpaid leave on days when his religious observance conflicted with his work schedule.
+
+### Why These Alternatives Were Not Viable in the Long Run:
+1. **Shift Swaps**: While shift swaps might seem like a simple solution, they rely on the voluntary cooperation of other employees. This approach is not guaranteed to work consistently, especially if other employees are unwilling or unable to swap shifts. Over time, this could create tension or resentment among coworkers and disrupt workplace harmony.
+2. **Use of a Relief Worker**: Hiring a relief worker solely to accommodate Hardison's religious observance would impose additional costs on TWA. The Supreme Court ruled that this would constitute an undue hardship, as it would require the employer to bear more than a de minimis cost.
+3. **Job Reassignment**: Reassigning Hardison to another position might not always be feasible, especially if no suitable positions are available or if such a move would disrupt the company's operations. Additionally, reassignment could be seen as preferential treatment, potentially leading to claims of unfairness by other employees.
+4. **Unpaid Leave**: While unpaid leave would allow Hardison to observe his Sabbath, it would result in a loss of income for him. This solution does not address the underlying issue of scheduling conflicts and could be financially burdensome for the employee over time.
+
+### Fairness of Granting Special Treatment:
+The Supreme Court emphasized that Title VII does not require employers to provide special treatment to accommodate an employee's religious practices if doing so would impose an undue hardship. Granting Hardison special treatment could have set a precedent requiring employers to make significant accommodations for individual employees, potentially disrupting business operations and creating inequities among employees. In this context, the Court found that it would not be fair or reasonable to require TWA to bear the burden of accommodating Hardison's religious practices at the expense of its operational needs.
+
+### Conclusion:
+The alternatives suggested by the Court of Appeals were not viable in the long run because they either imposed undue hardship on TWA, relied on unpredictable employee cooperation, or were financially impractical. The Supreme Court's decision in *Hardison* established that employers are not required to make accommodations that would result in more than a de minimis cost or disruption, balancing the interests of religious freedom with the practical realities of business operations.

@@ -1,0 +1,26 @@
+The methods used to select the sample population for a research study can vary widely depending on the study's objectives, design, and available resources. Here are some common sampling methods that might have been used:
+
+### 1. **Random Sampling**
+   - **Simple Random Sampling**: Every individual in the population has an equal chance of being selected.
+   - **Stratified Random Sampling**: The population is divided into subgroups (strata) based on specific characteristics, and random samples are taken from each stratum.
+   - **Cluster Sampling**: The population is divided into clusters, and entire clusters are randomly selected for inclusion in the sample.
+   - **Systematic Sampling**: Every nth individual is selected from a list of the population.
+
+### 2. **Non-Random Sampling**
+   - **Convenience Sampling**: Participants are selected based on their availability and willingness to participate.
+   - **Purposive Sampling**: Participants are chosen based on specific characteristics or criteria relevant to the study.
+   - **Snowball Sampling**: Existing participants recruit future participants from among their acquaintances.
+
+### 3. **Mixed Methods**
+   - **Quota Sampling**: The population is divided into subgroups, and a non-random sample is taken from each subgroup to meet a predefined quota.
+   - **Sequential Sampling**: Participants are selected in a sequence until a certain condition is met, such as reaching a sufficient sample size or saturation in qualitative research.
+
+### 4. **Other Considerations**
+   - **Inclusion and Exclusion Criteria**: Specific criteria are set to determine who is eligible to participate in the study.
+   - **Power Analysis**: Used to determine the minimum sample size required to detect an effect, if the study aims to test hypotheses.
+
+### Context-Specific Methods
+   - **Geographic Sampling**: Participants are selected based on their geographic location.
+   - **Time-Based Sampling**: Participants are selected based on a specific time frame or event.
+
+The specific method used would be detailed in the study's methodology section, along with the rationale for choosing that method. If you have a particular study in mind, you may want to refer to its methodology section for precise details.

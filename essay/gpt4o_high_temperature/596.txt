@@ -1,0 +1,29 @@
+Test reliability refers to the consistency and stability of test scores over time or across various conditions. A reliable test yields similar results under consistent conditions and is free from unwanted variability that does not relate to what is being measured. Reliability is often defined in terms of two key dimensions: temporal stability and internal consistency.
+
+### Relationship with Random Errors
+
+Random errors are irregular fluctuations in a measurement that arise from unpredictable factors affecting the assessment process. These errors can lead to variations in test scores that do not reflect the true ability or characteristic being measured. Test reliability is inversely related to random errors; higher reliability indicates fewer random errors and vice versa. In essence, when a test is reliable, there is a smaller influence from random errors, suggesting that the scores are more reflective of the actual traits or abilities of the test takers.
+
+### Types of Errors in Testing
+
+Errors in testing generally fall into two broad categories: systematic errors and random errors.
+
+1. **Random Errors:**
+   - These are unsystematic and arise from unpredictable variations in the testing environment, test administration, or scoring. For example:
+     - Fluctuations in a test taker's mood or physical condition on the day of the test
+     - Minor errors in administering the test questioning (e.g., reading a question slightly differently each time)
+     - Random scoring errors, including miscalculations or variations in scoring by different raters
+   - Since random errors fluctuate up and down, they can cancel each other out when considering multiple test administrations, which is why collecting data from repeated testing can lead to a better estimate of true scores.
+
+2. **Systematic Errors:**
+   - Unlike random errors, systematic errors consistently skew the results in one direction. These can arise from biases in test design, administration, interpretation, or evaluation:
+     - Test bias: Some tests may favor specific cultural or socio-economic groups, resulting in systematically higher or lower scores based on those characteristics.
+     - Test construction flaws: Poorly worded questions can confuse the test taker and lead to consistently incorrect answers.
+     - Rater bias: In essays or open-ended questions, a rater’s personal preferences might result in consistent over- or under-scoring.
+     - Changes in the construct over time: A test may measure different or broader constructs after a candidate syllabus change, which can lead to systematic differences in observational outcomes.
+
+### Importance of Test Reliability
+
+Ensuring high reliability in tests is crucial for accurate evaluation and decision-making. Unreliable test scores can lead to inaccurate assessments of an individual’s abilities or progress, affecting educational placements, job selections, and psychological diagnoses, among other applications. Reliability is typically assessed using statistical methods such as cronbach's alpha for internal consistency or test-retest correlations to see how well individuals perform across multiple administrations of the same test.
+
+In summary, test reliability is fundamentally concerned with the degree to which scores remain consistent in the face of random errors, making it critical for trustworthy assessment practices. Understanding the nuances of random and systematic errors can help in designing better tests and in interpreting test results meaningfully.

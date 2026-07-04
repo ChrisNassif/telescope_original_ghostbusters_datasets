@@ -1,0 +1,34 @@
+The percentage of the bill left as a tip can be influenced by numerous factors. 
+
+1. **Food Quality**: Higher food quality can lead to greater customer satisfaction, which is likely to result in a larger tip. Conversely, poor food may lead to diminished satisfaction and a lower tip.
+
+2. **Server's Gender**: Research suggests that the gender of the server can influence tipping behavior. Some studies indicate that male servers might receive higher tips from female customers, while female servers may receive more from male customers, potentially reflecting social dynamics and stereotypes.
+
+3. **Dining Party's Size**: Larger parties may tip differently due to varying expectations around service and gratuity norms. They might also leave a higher total because the combined bills are larger, but the percentage could vary based on the group's satisfaction with the service.
+
+4. **Customer Familiarity**: Regular customers who are familiar with the restaurant or server may tip more generously due to loyalty or a sense of connection compared to first-time diners.
+
+### Strengths and Limitations of Personalized Messages
+
+**Strengths**:
+- **Direct Communication**: Personalized messages on bills can directly engage customers, potentially enhancing their dining experience and prompting a higher tip.
+- **Behavioural Nudges**: If the message effectively communicates specials or encourages positive behaviors, it might influence tipping indirectly through increased satisfaction.
+
+**Limitations**:
+- **Variability in Reception**: Not all customers will respond positively to personalized messages; some might find it intrusive or unnecessary.
+- **Lack of Control**: It may be difficult to isolate the effect of the personalized message from other variables that impact tipping (like server performance or ambient conditions).
+- **Limited Scope**: This approach may not capture the diverse customer base adequately, as preferences and responses to messages can vary widely across demographics.
+
+### Improving Study Design and Implementation
+
+1. **Randomization**: Implement a randomized control trial where different groups receive either personalized messages or standard checks, allowing for a clearer analysis of the message's impact on tipping behavior.
+
+2. **Broader Demographics**: Ensure that the sample includes a diverse range of customers to assess how various demographics respond to personalized messages.
+
+3. **Longitudinal Studies**: Conduct follow-up studies over time to see if effects persist. This can help differentiate short-term responses from lasting changes in behavior.
+
+4. **Multifactorial Analysis**: Consider multiple independent variables (food quality, server's gender, etc.) simultaneously to assess their interaction effects on tipping.
+
+5. **Qualitative Feedback**: Alongside quantitative data on tipping, gather qualitative feedback about customer attitudes towards personalized messages to understand their impact better.
+
+By incorporating these improvements, the study could enhance its validity, offering deeper insights into the complexities of restaurant tipping culture.

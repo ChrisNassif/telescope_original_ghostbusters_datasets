@@ -1,0 +1,26 @@
+The **Commercial Advertisement Loudness Mitigation (CALM) Act of 2012** was enacted to address the issue of excessively loud television commercials by mandating that advertisements maintain the same average volume as the programs they accompany. The Act has had a measurable impact in reducing the disparity between program and commercial volume, but its effectiveness has been limited by several factors, and advertisers have found ways to circumvent its restrictions.
+
+### Effectiveness of the CALM Act
+1. **Standardization of Volume Measurement**: The Act required the Federal Communications Commission (FCC) to adopt the Advanced Television Systems Committee (ATSC) A/85 standard, which measures loudness based on average volume rather than peak volume. This has helped to create a more consistent audio experience for viewers.
+2. **Reduction in Complaints**: Initially, the Act led to a significant decrease in consumer complaints about loud commercials, indicating that it achieved its primary goal in many cases.
+3. **Industry Compliance**: Most broadcasters and advertisers have complied with the Act, as violations can result in fines and other penalties. This has contributed to a general improvement in the consistency of audio levels.
+
+### Limitations of the CALM Act
+1. **Enforcement Challenges**: The FCC relies on consumer complaints to identify violations, which means that enforcement is reactive rather than proactive. Many viewers may not file complaints, allowing some violations to go unnoticed.
+2. **Technical Loopholes**: The Act does not address all aspects of sound manipulation. For example, advertisers can use techniques like **dynamic range compression** to make commercials sound more attention-grabbing without technically violating the average volume standard.
+3. **Exemptions and Ambiguities**: Certain types of programming, such as live broadcasts and infomercials, are exempt from the Act. Additionally, the Act does not apply to streaming services, which have become increasingly popular.
+4. **Global vs. Local Ads**: Local broadcasters and smaller advertisers may lack the technical expertise or resources to fully comply with the Act, leading to inconsistencies in enforcement.
+
+### Circumvention During the COVID-19 Pandemic
+During the COVID-19 pandemic, there was a notable increase in complaints about loud commercials, suggesting that some advertisers may have exploited the Act’s limitations. Specific tactics include:
+1. **Emphasizing Mid-Range Frequencies**: Advertisers have focused on boosting mid-range frequencies, which are more perceptible to the human ear, making ads seem louder without exceeding the average volume threshold.
+2. **Increased Use of Attention-Grabbing Audio**: Advertisers have used sharper, more abrupt sounds or jingles to capture viewer attention, even within the allowed volume limits.
+3. **Targeting Streaming Platforms**: With the rise of streaming services, advertisers have shifted some of their efforts to platforms not covered by the CALM Act, where they can use louder ads without regulatory consequences.
+
+### Alternative Solutions
+To address these issues, some have called for:
+1. **Expanding the CALM Act**: Extending the Act’s provisions to cover streaming services and other digital platforms.
+2. **Strengthening Enforcement**: Implementing proactive monitoring systems and increasing penalties for violations.
+3. **Updating Technical Standards**: Revising the ATSC A/85 standard to account for newer audio manipulation techniques and ensure a more consistent viewing experience.
+
+In conclusion, while the CALM Act has made progress in reducing the volume disparity between commercials and programming, its limitations and evolving advertising practices have undermined its effectiveness. The increased complaints during the COVID-19 pandemic highlight the need for updated regulations and enforcement mechanisms to keep pace with changes in the media landscape.

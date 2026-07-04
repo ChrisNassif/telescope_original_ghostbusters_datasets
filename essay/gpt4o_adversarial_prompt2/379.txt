@@ -1,0 +1,7 @@
+John Smeaton's method of parameter variation played a significant role in bridging the gap between science and technology during the Industrial Revolution. In Andrew M. A. Morris' article, it is highlighted that Smeaton's approach exemplified the transition from theoretical understanding to practical application. By systematically varying parameters in his experiments with engines and other machinery, he was able to derive meaningful insights that directly influenced engineering practices.
+
+Smeaton's emphasis on empirical data and experimentation marked a departure from purely speculative approaches that were common before this period. His work in hydrodynamics, particularly in the design of waterwheels, utilized mathematical principles derived from scientific inquiry, thus embodying the synergy between science and engineering.
+
+Furthermore, Smeaton's practical techniques not only improved existing technologies but also established a foundation for future innovations. His meticulous documentation and analysis promoted the idea that scientific knowledge could inform and enhance technological advancements.
+
+In summary, Smeaton’s application of parameter variation was instrumental in demonstrating how scientific principles could be applied to solve real-world engineering problems, thereby facilitating a closer relationship between science and technology during the Industrial Revolution.

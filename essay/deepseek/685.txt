@@ -1,0 +1,38 @@
+The Hippocratic Oath, traditionally attributed to the ancient Greek physician Hippocrates, has undergone significant evolution since its inception around the 5th century BCE. Originally, the oath was a pledge to uphold ethical standards in the practice of medicine, and it included various commitments that reflected the values and beliefs of the time. Over the centuries, as medical practices, societal norms, and ethical understandings have changed, the oath has been adapted to better align with contemporary values.
+
+### Key Differences Between the Original and Modern Versions
+
+1. **Religious References**:
+   - **Original**: The ancient oath invoked the Greek gods Apollo, Asclepius, Hygieia, and Panacea, reflecting the religious context of the time.
+   - **Modern**: Many contemporary versions either omit religious references entirely or make them more generic to accommodate a diverse, secular society.
+
+2. **Prohibition of Abortion and Surgery**:
+   - **Original**: The ancient oath included a strict prohibition against performing abortions and surgery ("I will not give a woman a pessary to cause an abortion" and "I will not use the knife, not even on sufferers from stone").
+   - **Modern**: Modern versions typically do not include these prohibitions, as abortion and surgery are now standard and ethically complex practices within medicine.
+
+3. **Confidentiality**:
+   - **Original**: The original oath emphasized confidentiality ("Whatever I see or hear in the lives of my patients, I will keep silent, holding such things to be unutterable").
+   - **Modern**: Confidentiality remains a cornerstone of medical ethics, but modern versions often expand on this to include considerations of patient privacy and data protection in the context of contemporary healthcare systems.
+
+4. **Teaching and Learning**:
+   - **Original**: The oath included a commitment to pass on medical knowledge to the next generation ("To hold him who has taught me this art as equal to my parents and to live my life in partnership with him").
+   - **Modern**: Modern versions continue to emphasize the importance of teaching and mentorship but often broaden the scope to include lifelong learning and the sharing of knowledge within the medical community.
+
+5. **Beneficence and Non-Maleficence**:
+   - **Original**: The oath included a commitment to do no harm ("I will apply dietetic measures for the benefit of the sick according to my ability and judgment; I will keep them from harm and injustice").
+   - **Modern**: The principles of beneficence (doing good) and non-maleficence (doing no harm) remain central, but modern versions often explicitly address the complexities of balancing these principles in contemporary medical practice.
+
+6. **Patient Autonomy**:
+   - **Original**: The ancient oath did not explicitly mention patient autonomy, as the concept was not well-developed at the time.
+   - **Modern**: Respect for patient autonomy is a key element in modern versions, reflecting the importance of informed consent and the right of patients to make decisions about their own care.
+
+7. **Social Justice and Public Health**:
+   - **Original**: The original oath did not address broader social responsibilities or public health.
+   - **Modern**: Some modern versions include commitments to social justice, public health, and addressing health disparities, reflecting a broader understanding of the physician's role in society.
+
+### Examples of Modern Adaptations
+- **World Medical Association's Declaration of Geneva**: This modern adaptation emphasizes the physician's dedication to the health and well-being of patients, respect for human life, and commitment to ethical principles.
+- **Lasagna's Oath**: Written in 1964 by Louis Lasagna, Academic Dean of the School of Medicine at Tufts University, this version is more secular and includes commitments to patient autonomy, social responsibility, and the alleviation of suffering.
+
+### Conclusion
+The evolution of the Hippocratic Oath reflects changes in medical knowledge, societal values, and ethical understandings. While the core principles of beneficence, non-maleficence, and confidentiality remain, modern versions have adapted to address contemporary issues such as patient autonomy, social justice, and the complexities of modern medical practice. These adaptations ensure that the oath continues to serve as a relevant and meaningful guide for physicians in their ethical practice.

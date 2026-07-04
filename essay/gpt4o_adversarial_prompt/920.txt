@@ -1,0 +1,17 @@
+The synthesis of serotonin, dopamine, and norepinephrine involves several key steps and precursor substances. 
+
+**Serotonin Synthesis:**
+1. **Precursor:** The process starts with the amino acid **tryptophan**.
+2. **Hydroxylation:** Tryptophan is first hydroxylated by the enzyme tryptophan hydroxylase to form **5-hydroxytryptophan (5-HTP)**.
+3. **Decarboxylation:** Then, 5-HTP is decarboxylated by the enzyme aromatic L-amino acid decarboxylase to produce **serotonin (5-HT)**.
+
+**Dopamine Synthesis:**
+1. **Precursor:** The synthesis begins with the amino acid **tyrosine**.
+2. **Hydroxylation:** Tyrosine is hydroxylated by the enzyme tyrosine hydroxylase to form **dihydroxyphenylalanine (DOPA)**.
+3. **Decarboxylation:** DOPA is then decarboxylated by aromatic L-amino acid decarboxylase to yield **dopamine**.
+
+**Norepinephrine Synthesis:**
+1. **Precursor:** Norepinephrine synthesis begins with dopamine.
+2. **Hydroxylation:** Dopamine is converted to **norepinephrine** through the action of dopamine β-hydroxylase, which hydroxylates dopamine.
+
+In summary, **serotonin** is synthesized from **tryptophan**, **dopamine** is derived from **tyrosine**, and **norepinephrine** is formed from **dopamine**. Each process involves specific **enzymes** and steps that transform the precursors into the final neurotransmitters.

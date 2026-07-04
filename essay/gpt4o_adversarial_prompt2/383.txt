@@ -1,0 +1,23 @@
+Kantian ethics is an ethical framework developed by the philosopher Immanuel Kant in the late 18th century. Central to Kant's moral philosophy is the concept of the **categorical imperative**, which serves as a foundational principle that guides moral reasoning and decision-making. 
+
+### Categorical Imperative
+
+The categorical imperative is a way to evaluate motivations for action. It asserts that one should act only according to that maxim (or principle) that one would want to become a universal law. In simpler terms, it means you should only act in a way that you would be willing to see everyone else act in the same situation. Kant presents several formulations of the categorical imperative, two of the most notable being:
+
+1. **The Formula of Universal Law**: Act only according to that maxim by which you can at the same time will that it should become a universal law.
+   
+2. **The Formula of Humanity**: Act in such a way that you treat humanity, whether in your own person or in the person of any other, always at the same time as an end and never merely as a means to an end.
+
+These formulations highlight that ethical actions must be universally applicable and respect the inherent dignity of all individuals.
+
+### Non-Consequential Ethics
+
+Kant’s ethical framework is classified as non-consequentialist because it emphasizes the morality of actions themselves rather than their outcomes. In Kantian ethics, the rightness or wrongness of an action is determined by whether it adheres to a moral duty, guided by rationality and the categorical imperative, rather than by the consequences that arise from the action.
+
+### Conflict Between Universal Morality and Subjective Circumstances
+
+A significant conflict in Kant's ethical position arises from the tension between universal moral laws and the subjective circumstances that individuals face. Kant argues that moral laws must apply universally, meaning that they are binding regardless of personal feelings, cultural contexts, or individual circumstances. This universality seeks to provide a stable foundation for moral judgments that transcends individual biases.
+
+However, this can lead to difficulties when individuals encounter unique situations that may not align neatly with universal moral rules. Critics often point out that strict adherence to universal maxims can be rigid and may not adequately account for the complexities of human life. For instance, in a situation where telling the truth could lead to harm, such as revealing a location of a person being pursued, Kant's ethics would suggest that one must always tell the truth, regardless of the consequences. This can feel counterintuitive, as many people might argue that the moral action should take into account the specific circumstances.
+
+Thus, while Kantian ethics promotes a consistent moral framework grounded in reason, it may struggle with the application of universal principles in situations that deeply involve personal or contextual factors. This conflict raises questions about how to balance adherence to universal moral laws with the nuances of individual circumstances, a challenge that remains relevant in ethical discussions today.

@@ -1,0 +1,39 @@
+The Commercial Advertisement Loudness Mitigation (CALM) Act, enacted in December 2011 and implemented in December 2012, was designed to regulate the volume of television commercials, mandating that the loudness of commercials should not exceed that of the programming content they accompany. The intent was to prevent the jarring experience of loud commercials, which had long been a source of annoyance for viewers.
+
+### Effectiveness of the CALM Act
+
+The CALM Act has had a noticeable impact in terms of reducing the volume disparities between television programming and commercials. Initial implementation of the Act led to a decline in complaints about the loudness of commercials. The Federal Communications Commission (FCC), which oversees the enforcement of the Act, noted that adherence to the rules generally improved after the regulations took effect. However, effectiveness may vary based on the enforcement of the rules and adherence by different networks and advertisers.
+
+### Limitations of the Act
+
+While the CALM Act has made strides in regulating loud commercials, it has several limitations:
+
+1. **Measurement Challenges**: The Act relies on specific technical standards for measuring loudness, which can be complex and can differ among stations and networks. Some networks may exploit variations in these measurement practices.
+
+2. **Compliance and Enforcement**: Though the Act mandates standards, enforcement can be sporadic. The FCC requires viewer complaints to initiate investigations, which means that unless viewers are proactive about reporting violations, non-compliance may go unchecked.
+
+3. **Creative Content**: The Act applies only to the loudness of audio. Advertisers can still employ other techniques such as attention-grabbing effects or impactful content that draws attention, even if they're not technically louder.
+
+4. **Industry Adaptations**: The advertising industry is known for its creativity in circumventing regulations. Advertisers might adjust the mixing levels of their ads to stay within permissible loudness while still ensuring ads are impactful.
+
+### Circumvention Strategies by Advertisers
+
+Advertisers have utilized various tactics to sidestep the restrictions imposed by the CALM Act. Some of these include:
+
+1. **Dynamic Range**: Advertisers can use audio techniques that create a perceived loudness without violating the decibel limits measured by the CALM Act. By enhancing lower frequency sounds or using sound effects strategically, they can capture viewer attention.
+
+2. **Ad Placement and Timing**: Advertisers often choose placements or contexts for commercials—like during particularly loud programming segments—to ensure their ads seem more dramatic or engaging, even if they're not technically loud.
+
+3. **Multiple Commercials in Sequence**: By clustering commercials together, networks can create a cumulative effect that perceivably draws viewer attention, even though each individual ad complies with the loudness regulations.
+
+### Increased Complaints During COVID-19
+
+During the COVID-19 pandemic, there was a noted increase in viewer complaints regarding loud commercials. Several factors contributed to this phenomenon:
+
+1. **Heightened Viewing Habits**: With more people staying at home and watching television, viewers were more likely to notice and voice their frustrations about loud commercials.
+
+2. **Increased Advertising Demand**: The surge in advertising, particularly for health-related products and services, might have led advertisers to push more aggressive ad techniques.
+
+3. **Context of Anxiety**: The emotional and mental state during the pandemic may have made loud commercials more intrusive, leading to heightened complaints.
+
+In conclusion, while the CALM Act has made some progress in mitigating the volume of television commercials, its limitations and the ingenuity of advertisers have led to ongoing challenges. The increase in complaints during the COVID-19 pandemic further underscores that the issue of commercial loudness remains a complex matter, requiring continuous attention and, possibly, further regulatory refinement.

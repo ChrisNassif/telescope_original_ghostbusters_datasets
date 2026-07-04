@@ -1,0 +1,31 @@
+In the film "Coded Bias," several key problems associated with facial recognition algorithms are highlighted:
+
+1. **Bias and Accuracy**: The film discusses how facial recognition technologies often display racial and gender biases. For instance, the algorithms have been found to misidentify individuals, particularly women and people of color, at a higher rate than white males. This discrepancy arises from the underrepresentation of diverse populations in the training datasets used to develop these algorithms.
+
+2. **Privacy Concerns**: The film points to the invasiveness of facial recognition technologies, which can be deployed without public consent or visibility, raising significant ethical and privacy issues.
+
+3. **Lack of Regulation**: There is a mention of the lack of robust regulations governing the use of facial recognition technology. Without oversight, there is an increased risk of misuse and abuse of these technologies by authorities.
+
+4. **Invisibility to Users**: The algorithms function as "black boxes," making it difficult for users (including law enforcement and public entities) to understand how decisions are made, leading to a potential lack of accountability and accountability.
+
+To reduce bias based on race and gender in facial recognition algorithms, several strategies can be implemented:
+
+1. **Diverse Datasets**: Ensuring that the datasets used to train these algorithms are diverse and representative of different ethnicities, genders, and other demographic factors. This can foster more accurate recognition across populations.
+
+2. **Transparency**: Organizations should maintain transparency about how their algorithms function, including the data sources and methodologies used. This can help identify biases better and encourage accountability.
+
+3. **Bias Testing and Auditing**: Technology developers should regularly test and audit their algorithms for bias before deployment. This can involve external audits by third parties to ensure integrity and impartiality.
+
+4. **Inclusive Development**: Diverse teams should be involved in the development process of these technologies. This access to varied perspectives can help to identify potential biases and limit technological blind spots.
+
+5. **Regulatory Frameworks**: Establishing and enforcing regulatory frameworks that govern the use of facial recognition technology can help protect civil rights and promote responsible use.
+
+Regarding accountability, it plays a crucial role in the ethical and proper use of technology in surveillance and investigations involving racialized minorities. 
+
+- **Establishing Ethical Guidelines**: Involvement of policymakers, ethicists, and community representatives in establishing clear guidelines ensures that technologies are applied in non-discriminatory ways.
+
+- **Response and Responsibility**: Developers and law enforcement should be held accountable for any misuse or harmful outcomes resulting from their use of facial recognition technology. Clear channels for reporting issues should be created.
+
+- **Public Oversight**: Active community oversight of surveillance technologies can empower residents to advocate for their rights and to question the motives and workings of such technologies.
+
+Overall, proactive measures towards accountability and bias mitigation are critical in addressing the ethical challenges posed by facial recognition technologies, especially regarding marginalized communities.

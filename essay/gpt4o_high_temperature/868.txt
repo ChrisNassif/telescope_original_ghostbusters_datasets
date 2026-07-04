@@ -1,0 +1,7 @@
+**Essay Prompt: Caster Mechanism Components and Their Functions**
+
+In this essay, you are tasked with exploring the intricate design of caster mechanisms, which are widely utilized in furniture, carts, and various industrial applications to facilitate the movement of objects. Begin by identifying and discussing the primary components of a caster mechanism, including the wheel, axle, mounting plate, swivel mechanism, and brake system. Describe the function of each component in not only enabling mobility but also enhancing the overall efficiency of object movement.
+
+Next, delve into the materials used for each component, such as plastic, metal, rubber, and composites. Justify the selection of these materials by considering factors such as durability, friction, weight, and cost-effectiveness. 
+
+Conclude your essay with an evaluation of the importance of each component in the stable functioning of the caster mechanism, including how their design and materials contribute to smooth movement, load capacity, and maneuverability. Discuss potential scenarios where inadequate components might lead to failure in functionality, ultimately highlighting the critical nature of design choices in the performance of caster mechanisms.

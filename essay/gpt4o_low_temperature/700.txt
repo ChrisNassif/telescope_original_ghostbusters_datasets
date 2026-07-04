@@ -1,0 +1,19 @@
+To provide a detailed answer, I would need specific information about the research study you are referring to, as sample selection methods can vary widely depending on the study's design, objectives, and context. However, I can outline some common methods used to select sample populations in research studies:
+
+1. **Random Sampling**: This method involves selecting individuals from a larger population in such a way that each individual has an equal chance of being chosen. This can help ensure that the sample is representative of the population.
+
+2. **Stratified Sampling**: In this method, the population is divided into subgroups (strata) based on certain characteristics (e.g., age, gender, income level), and random samples are taken from each stratum. This ensures representation from all subgroups.
+
+3. **Systematic Sampling**: This involves selecting every nth individual from a list of the population. For example, if you have a list of 1000 individuals and want a sample of 100, you might select every 10th person.
+
+4. **Cluster Sampling**: In this method, the population is divided into clusters (often geographically), and entire clusters are randomly selected. This is useful when the population is large and spread out.
+
+5. **Convenience Sampling**: This non-probability sampling method involves selecting individuals who are easiest to reach or sample. While it is less rigorous, it is often used in exploratory research.
+
+6. **Purposive Sampling**: Also known as judgmental sampling, this method involves selecting individuals based on specific characteristics or criteria relevant to the research question.
+
+7. **Quota Sampling**: This method involves ensuring that certain characteristics are represented in the sample to a predetermined extent. Researchers set quotas for different subgroups.
+
+8. **Snowball Sampling**: This is often used in qualitative research where existing study subjects recruit future subjects from among their acquaintances. This is useful for hard-to-reach populations.
+
+If you can provide more details about the specific research study, I can give a more tailored response regarding the sample selection methods used.

@@ -1,0 +1,43 @@
+Obtaining news from social media platforms presents several issues, while concurrently, there is growing distrust towards mainstream news sources. Here are some key aspects to consider:
+
+### Issues with Social Media as a News Source
+
+1. **Misinformation and Disinformation**: 
+   - **Misinformation** refers to inaccurate or misleading information shared without malicious intent, while **disinformation** is the spread of false information with the intent to deceive. The fast-paced nature of social media allows wrong information to spread quickly before it's corrected or debunked.
+   - This can lead to public confusion, spread panic, or alter perceptions of events. Moreover, sensationalism often outperforms factual reporting in engagement metrics, incentivizing the sharing of outrageous or unverifiable claims.
+
+2. **Echo Chambers and Filter Bubbles**: 
+   - Social media algorithms often prioritize content that aligns with the user's existing beliefs, fostering an echo chamber where people are only exposed to ideas and information that reconfirm their worldview.
+   - This perpetuates polarization and tribalism, as news consumption becomes a form of group identity, leading users to distrust information from contrasting viewpoints.
+
+3. **Lack of Verification**:
+   - Unlike traditional media outlets, which have rigorous editorial standards and processes, information on social media can go viral with little to no verification. Users may share stories without fact-checking, emphasizing quantity and speed over quality and credibility.
+
+4. **Anonymity**:
+   - The anonymity provided by social media platforms allows users to create and spread false narratives without accountability. This contributes to a deterioration of civil discourse and enables the spread of hatred, conspiracy theories, and other incendiary content with little fear of repercussions.
+
+### Distrust Towards Mainstream News Sources
+
+1. **Perceived Bias and Censorship**:
+   - Many people believe mainstream media outlets have an inherent bias or agenda that influences their reporting, leading them to question the objectivity of the news. This distrust is fueled by selective coverage and the perception that certain perspectives are underrepresented.
+   - Censorship and the fear of "fake news" can reinforce these sentiments, especially when users feel their views are marginalized or ridiculed.
+
+2. **Information Overload**:
+   - With the volume of news available, people struggle to navigate what is credible and relevant. This overwhelming complexity can lead to skepticism regarding even reliable sources, as individuals may find numerous conflicting pieces of information.
+
+3. **Past Scandals and Errors**:
+   - Instances where traditional media have disseminated incorrect information, exhibited sensationalism, or revealed conflicts of interest can erode trust. This
+is especially true in high-stakes events or reporting significant social issues, prompting the public to turn to alternative sources, including social media.
+
+### Contribution of Anonymity and Speed
+
+1. **Speed of News Spread**:
+   - News travels faster on social media than through traditional channels. This speed can cause a rush to report or react to events without proper vetting, increasing the likelihood of sharing inaccurate or speculative information.
+
+2. **Anonymity and Accountability**: 
+   - Users can spread news without revealing their identity, which diminishes accountability. Anonymity can lead to a lower standard for truthfulness—fact-checking often becomes less of a priority, and users may push forward narratives that serve their agendas without verifying credibility.
+
+3. **Diffusion of Responsibility**: 
+   - The decentralized nature of social media disperses responsibility for information quality across its users. This principle means misinformation is often attributed to collective habits rather than individual sources, complicating efforts to address false narratives.
+
+In summary, while social media provides quick access to diverse viewpoints and real-time information, it serves as a double-edged sword through misinformation, lack of credibility, and fostered polarization. Concurrently, distrust towards mainstream news erodes from perceptions of bias and historical failures, deepening the reliance on uncontrolled social media for news. Colliding paths of anonymous news dissemination and quick consumption make it vital for users to develop critical thinking skills and media literacy.

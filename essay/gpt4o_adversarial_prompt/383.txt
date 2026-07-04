@@ -1,0 +1,11 @@
+Kantian ethics is a deontological ethical theory developed by the philosopher Immanuel Kant, which emphasizes duty, moral rules, and the inherent value of human beings. At the foundation of Kantian ethics is the concept of the categorical imperative. The categorical imperative is a universal moral law that applies to all rational beings, regardless of their desires or circumstances.
+
+The categorical imperative can be formulated in several ways, but one prominent formulation is: act only according to that maxim by which you can at the same time will that it should become a universal law. This means that one should act in a way that their actions could be universally applied without contradiction, emphasizing universality and consistency in moral decision-making.
+
+A key conflict in Kantian ethics arises between universal morality and subjective circumstances. Kant argues that moral principles must be universalizable — they must apply to everyone at all times. This idea of universal morality means that ethics is based on objective standards, not personal feelings or particular situations.
+
+However, subjective circumstances — the unique contexts and individual situations of people — can sometimes challenge the rigid application of universal moral laws. For example, someone might face a dilemma where following a categorical imperative could lead to harm for an individual or a loved one, creating tension between what is universally moral and what may seem compassionate or right in a specific scenario.
+
+Kant's non-consequential ethical position holds that the morality of an action is determined by the action itself, not by its outcomes. This can lead to conflicts where adhering to a strict moral guideline might result in negative consequences for individuals. Thus, while Kantian ethics aims for a consistent and universal framework for moral decision-making, it struggles to account for the complexities and nuances of real-life situations, where subjective circumstances could guide one to different moral conclusions. 
+
+In summary, in Kantian ethics, the categorical imperative stands for universal moral law, while the conflict with subjective circumstances highlights the tension between universalism and individual context in ethical reasoning.

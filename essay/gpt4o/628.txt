@@ -1,0 +1,9 @@
+Based on the scale provided, here’s how you might rate your experiences with manifestations of anxiety:
+
+- **Never:** You do not experience these feelings at all.
+- **Sometimes:** You occasionally feel manifestations of anxiety but they are not frequent.
+- **Often:** You frequently experience feelings of anxiety such as fear, anger, and irritability.
+- **Very often:** You have these feelings a majority of the time.
+- **Constantly:** You are always experiencing manifestations of anxiety.
+
+Please choose the option that best describes your personal experience.

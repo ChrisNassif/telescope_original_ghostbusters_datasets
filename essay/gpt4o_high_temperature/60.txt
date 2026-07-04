@@ -1,0 +1,31 @@
+**Overview of Anthrax and Its Agent**
+
+Anthrax is a serious infectious disease caused by the bacterium *Bacillus anthracis*, a spore-forming, gram-positive rod. This bacterium can form dormant spores that can survive in the environment for long periods and can be found in soil, making the potential for outbreak particularly relevant in rural or agricultural areas.
+
+The most common forms of anthrax include:
+
+1. **Cutaneous Anthrax:** This form occurs when spores come in contact with broken skin and can cause sores or blisters.
+2. **Gastrointestinal Anthrax:** Results from consuming contaminated meat and can lead to severe digestive problems.
+3. **Inhalational Anthrax:** This most dangerous form occurs when spores are inhaled and can lead to severe respiratory distress and can be fatal if not treated quickly.
+
+**Current State of Anthrax in the United States**
+
+As of October 2023, anthrax remains a rare but significant public health concern in the United States. The national healthcare infrastructure is equipped to manage outbreaks and treat cases effectively; however, sporadic cases emerge, particularly in areas where livestock are raised. Past outbreaks, often linked to improperly handled animal products or exposure to wildlife, highlight the need for vigilant monitoring and control measures.
+
+Emerging concerns regarding anthrax have shifted into areas inconsistent with previous models. For instance, climate change has potential implications for the life cycle of *Bacillus anthracis*. Warmer conditions may increase the habitat for livestock and contribute to changes in spore viability in soil, possibly affecting transmission dynamics. 
+
+Given its biodefense implications, national preparedness for hybrid biological threats has increased, but isolated zoonotic spillovers do still occur, especially during farming operations.
+
+**Epidemiologic Triangle and Its Relevance**
+
+The epidemiologic triangle is a model that describes the interactions among an agent, host, and environment to understand the spread of a disease. The triangle components are as follows:
+
+1. **Agent:** In the case of anthrax, this is *Bacillus anthracis*. Manipulation of agricultural practices and better risk management associated with animal husbandry can diminish exposure. The resilience and spread of anthrax spores necessitate rigorous control measures, especially among livestock processors.
+
+2. **Host:** Hosts for anthrax infections may include herbivorous animals like cattle and sheep, who are primary reservoirs for the bacterium. Humans can become incidental hosts through exposure to infected animals or contaminated animal products. Strategies to observe livestock health and implemented vaccination efforts (before human infection risk peaks) can be crucial in diminishing prevalence.
+
+3. **Environment:** The environmental factors related to anthrax transmission include geographical regions with historical prevalence of the disease, typical animal husbandry procedures, and climate. Dry and warm climates have been associated with higher probabilities of spore activation and subsequent outbreaks, with environmental changes potentially expanding or realigning this risk into new areas.
+
+**Conclusion**
+
+Studying anthrax using the epidemiologic triangle allows public health officials and researchers to understand and address the complex interactions contributing to its occurrences. A robust response that incorporates controls for the agent, host monitoring, and meticulous management of environmental factors can significantly reduce the risk of both human exposure and potential outbreaks. Awareness campaigns, improved biosecurity in livestock management, ongoing public health responses, and scientific investigations are vital in ensuring that the risk of anthrax outbreaks remains low in the United States.

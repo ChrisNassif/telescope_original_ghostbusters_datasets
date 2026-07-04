@@ -1,0 +1,65 @@
+### Pathophysiology of Allergic Rhinitis
+
+Allergic rhinitis is a type I hypersensitivity reaction mediated by immunoglobulin E (IgE). The process begins when an allergen (e.g., pollen, dust mites, animal dander) is inhaled and comes into contact with the nasal mucosa. In sensitized individuals, the allergen binds to specific IgE antibodies on the surface of mast cells and basophils, triggering their degranulation. This releases preformed mediators such as histamine, as well as newly synthesized mediators like leukotrienes, prostaglandins, and cytokines (e.g., IL-4, IL-5, IL-13). These mediators cause vasodilation, increased vascular permeability, and stimulation of sensory nerves, leading to the classic symptoms of allergic rhinitis.
+
+### Symptoms
+
+**Subjective Symptoms (reported by the patient):**  
+- Nasal congestion  
+- Sneezing  
+- Rhinorrhea (runny nose)  
+- Pruritus (itching) of the nose, eyes, or throat  
+- Postnasal drip  
+- Fatigue (due to poor sleep quality)  
+
+**Objective Symptoms (observable by the clinician):**  
+- Nasal mucosa swelling and pallor  
+- Clear nasal discharge  
+- Allergic shiners (dark circles under the eyes)  
+- Transverse nasal crease (from frequent rubbing of the nose)  
+- Conjunctival redness and tearing  
+
+### Role of Hypersensitivity Reaction
+
+The type I hypersensitivity reaction is central to the development of allergic rhinitis. Sensitization occurs during initial exposure to an allergen, leading to the production of allergen-specific IgE antibodies. Upon re-exposure, the allergen binds to IgE on mast cells, triggering the release of inflammatory mediators. Histamine, in particular, is responsible for early-phase symptoms (e.g., sneezing, itching, rhinorrhea), while leukotrienes and cytokines contribute to the late-phase response (e.g., nasal congestion, mucosal swelling).
+
+### Inflammatory Mediators
+
+1. **Histamine:** Causes vasodilation, increased vascular permeability, and stimulation of sensory nerves, leading to itching, sneezing, and rhinorrhea.  
+2. **Leukotrienes (e.g., LTC4, LTD4):** Potent mediators of nasal congestion and mucus production.  
+3. **Prostaglandins (e.g., PGD2):** Contribute to vasodilation and nasal congestion.  
+4. **Cytokines (e.g., IL-4, IL-5, IL-13):** Promote eosinophil recruitment, IgE production, and chronic inflammation.  
+
+### Diagnosis and Conclusions
+
+A diagnosis of allergic rhinitis is typically based on:  
+1. **Clinical History:** Seasonal or perennial symptoms, triggers, and family history of atopy.  
+2. **Physical Examination:** Findings such as nasal mucosal pallor, clear discharge, and allergic shiners.  
+3. **Allergy Testing:** Skin prick tests or serum-specific IgE tests to identify causative allergens.  
+
+Subjective and objective findings together confirm the diagnosis and guide treatment.
+
+### Treatment Options
+
+1. **Pharmacological Treatments:**  
+   - **Intranasal Antihistamines (e.g., azelastine):** Effective for relieving sneezing, itching, and rhinorrhea with minimal systemic side effects.  
+   - **Intranasal Corticosteroids (e.g., fluticasone, mometasone):** First-line treatment for moderate to severe symptoms; reduce inflammation and improve all symptoms.  
+   - **Oral Antihistamines (e.g., loratadine, cetirizine):** Useful for mild symptoms but less effective for nasal congestion.  
+   - **Leukotriene Receptor Antagonists (e.g., montelukast):** Particularly helpful for patients with coexisting asthma.  
+
+2. **Environmental Control:**  
+   - Avoidance of allergens (e.g., using dust mite covers, removing pets, keeping windows closed during pollen season).  
+   - Air purifiers and frequent cleaning to reduce indoor allergens.  
+
+3. **Nasal Irrigation:**  
+   - Saline nasal rinses help clear allergens, reduce mucus, and improve symptom control.  
+
+### Evaluation of Treatment Effectiveness
+
+- **Intranasal Antihistamines:** Rapid onset of action (15–30 minutes) and effective for symptom relief but may cause local side effects like bitter taste.  
+- **Intranasal Corticosteroids:** Highly effective for long-term control but may take several days to show full benefit.  
+- **Environmental Control and Nasal Irrigation:** Non-pharmacological measures that significantly enhance symptom management and reduce reliance on medications.  
+
+### Conclusion
+
+Allergic rhinitis is a common condition driven by a type I hypersensitivity reaction and mediated by inflammatory mediators like histamine, leukotrienes, and cytokines. A combination of pharmacological treatments (e.g., intranasal antihistamines and corticosteroids) and non-pharmacological measures (e.g., environmental control, nasal irrigation) provides effective symptom

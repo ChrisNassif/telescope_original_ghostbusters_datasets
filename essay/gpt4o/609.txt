@@ -1,0 +1,22 @@
+The case of Brewer v. Williams (1977) is a significant Supreme Court decision regarding the right to counsel and the admissibility of evidence obtained in violation of that right. 
+
+### Background of the Case
+In this case, the defendant, Williams, had been charged with the abduction and murder of a 10-year-old girl. At the time of his arrest, he had been informed of his right to counsel, but he waived that right. However, he explicitly stated that he wanted to speak with an attorney before being interrogated.
+
+Following his arrest, Williams was transported to a police station, and during the transport, detectives engaged him in conversation. One of the detectives devised a strategy to elicit a confession from Williams by making comments appealing to his religious beliefs and expressing concern for the girl’s remains. Williams ultimately led the detectives to the location of the girl's body, which constituted the evidence in question.
+
+### Legal Question
+The core issue raised in the case was whether Williams' rights were violated due to the actions of law enforcement in obtaining evidence without him having the counsel he requested. Specifically, the question was whether the evidence obtained by police while he was denied his right to counsel was admissible in court.
+
+### Supreme Court Ruling
+The Supreme Court ruled in a 6-3 decision that Williams' right to counsel was indeed violated. The Court concluded that Williams had invoked his right to counsel by stating he wanted an attorney before discussing the case with police. Despite this clear indication, the police continued to engage with him, effectively eliciting incriminating statements and the location of the body.
+
+Justice Potter Stewart wrote the majority opinion, emphasizing that the right to counsel is a fundamental safeguard in ensuring fair legal representation. The Court held that any statements made by Williams after he invoked his right to counsel were inadmissible due to the violation of his Sixth Amendment rights.
+
+### Analysis
+The case illustrates a critical aspect of the Sixth Amendment's right to counsel. When a suspect invokes his right to counsel, law enforcement must cease all questioning until an attorney is present. In this scenario, the actions of the detectives amounted to an interrogation despite the defendant's clear request for legal representation.
+
+The Court further noted that the police tactics were coercive in nature, as detectives engineered a situation to induce a confession. This manipulation of the environment to bypass the defendant's rights was seen as fundamentally unfair.
+
+### Conclusion
+In Brewer v. Williams, the Supreme Court reaffirmed the importance of the right to counsel and established that law enforcement's failure to respect the defendant's invocation of that right led to the wrongful admission of evidence. The decision underscored that once a defendant requests an attorney, any evidence obtained through continued questioning without counsel present is likely deemed inadmissible, thereby protecting the integrity of the legal process and upholding the constitutional rights of defendants.

@@ -1,0 +1,23 @@
+Asthma is a chronic respiratory condition primarily affecting the lungs, specifically the airways. The pathophysiology of asthma involves inflammation, hyperreactivity, and obstruction of the bronchial tubes. 
+
+1. **Primary organ affected**: The **lungs** are the primary organ affected in asthma, particularly the small airways called bronchioles.
+
+2. **Physiological processes involved**:
+   - **Inflammation**: In asthma, the airway linings become inflamed and swollen due to various triggers such as allergens, irritants, or infections. This inflammation leads to increased mucus production and the infiltration of immune cells such as eosinophils and mast cells.
+   - **Bronchospasm**: In response to these triggers, the smooth muscles surrounding the airways constrict, leading to bronchospasm, which narrows the airways and obstructs airflow.
+   - **Airway remodeling**: Over time, chronic inflammation can result in structural changes in the airways, known as airway remodeling. This may lead to persistent airway constriction and hyperreactivity.
+
+3. **Common symptoms and signs of asthma**:
+   - **Wheezing**: A characteristic high-pitched sound when breathing, especially during exhalation.
+   - **Coughing**: Often more pronounced at night or early in the morning, it is a response of the airways to irritation.
+   - **Shortness of breath**: Difficulty in breathing or feeling breathless, which can interfere with daily activities.
+   - **Chest tightness**: A sensation of constriction or pressure in the chest area.
+
+4. **Importance of identifying different asthma zones**:
+   - Asthma is often categorized into three zones: **green zone**, **yellow zone**, and **red zone**. 
+     - **Green zone** indicates good control with no symptoms and normal peak flow.
+     - **Yellow zone** suggests caution, indicating worsening symptoms or peak flow readings that are lower than normal, signaling the need for a rescue inhaler or increased medication.
+     - **Red zone** represents an emergency situation with severe symptoms or peak flow readings significantly below normal, requiring immediate medical attention.
+   - Identifying these zones helps in managing asthma effectively, allowing for timely interventions and preventing severe exacerbations.
+
+In summary, asthma involves the **lungs**, characterized by **inflammation**, **bronchospasm**, and **airway remodeling**. Common symptoms include **wheezing**, **coughing**, **shortness of breath**, and **chest tightness**. Understanding the different asthma zones is crucial for effective management and improving patient outcomes.

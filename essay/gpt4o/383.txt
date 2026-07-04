@@ -1,0 +1,25 @@
+Kantian ethics is a deontological ethical theory developed by the German philosopher Immanuel Kant in the late 18th century. It is based on the notion that moral actions are determined by rationality and the intrinsic nature of the actions themselves, rather than by their consequences. Central to Kant's ethical framework is the concept of the *categorical imperative*, which serves as a foundational principle for moral action.
+
+### The Categorical Imperative
+
+Kant formulated the categorical imperative in several key formulations, but the most commonly cited are:
+
+1. **The Formula of Universal Law**: "Act only according to that maxim whereby you can, at the same time, will that it should become a universal law." This means that one should only act in a way that one would be willing to have everyone else act in the same situation. If an action cannot be universally applied without contradiction or an undesirable outcome, it is morally impermissible.
+
+2. **The Formula of Humanity**: "Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end." This emphasizes the intrinsic value of human beings and affirms that individuals should not be exploited or used solely for the benefit of others.
+
+3. **The Formula of Autonomy**: "Act only so that your will can regard itself at the same time as making universal law through its maxims." This formulation highlights the importance of rational agents being capable of self-legislation and moral lawmaking.
+
+### Universal Morality vs. Subjective Circumstances
+
+Kantian ethics asserts that morality is universal, objective, and applicable to all rational beings. This presents a unique challenge when faced with subjective circumstances, where personal situations and emotions can potentially conflict with moral duties.
+
+1. **Universal Morality**: Kant argues that moral principles should be universal and derived from reason. A moral act is one that can be willed to be a universal law without contradiction. This absoluteness leads to a very strict interpretation of duty; for instance, if lying cannot be universally accepted as a moral action (because if everyone lied, trust would evaporate), then it is always wrong, regardless of the situation or potential consequences.
+
+2. **Subjective Circumstances**: The challenge arises when subjective circumstances (such as personal relationships, emotional pain, or social pressures) come into play. For example, if telling a lie could save a friend's life, Kant’s framework would typically hold that one must still adhere to the principle of truth-telling, as the maxim of lying cannot be universalized. Critics argue that this rigid adherence to duty can lead to morally questionable outcomes where compassion for individuals suffering under strict moral obligations is overlooked.
+
+### Conflict Resolution
+
+Kant did recognize that there are some moral conflicts in real-life situations, but he maintained that rational agents must prioritize duty above personal inclinations. For example, in cases where two moral duties appear to conflict, Kant believed one must still act according to the duty that aligns with the higher moral law, suggesting that an agent must discern the more pressing moral obligation through rational deliberation.
+
+In summary, Kantian ethics emphasizes the role of reason and a commitment to universal moral laws through the categorical imperative, while acknowledging—though resisting—the complexities introduced by subjective circumstances. This tension illustrates the challenges inherent in applying a strict deontological framework within the nuanced realm of human experience and moral decision-making.

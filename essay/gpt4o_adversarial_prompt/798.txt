@@ -1,0 +1,13 @@
+Alan Westin identified four primary functions of privacy: **personal autonomy**, **emotional release**, **self-evaluation**, and **limited control**. 
+
+1. **Personal Autonomy**: This function emphasizes the individual's right to make decisions and control their own life, free from external interference or scrutiny. It is about preserving one's private sphere, allowing individuals to express themselves without fear of judgment.
+
+2. **Emotional Release**: The second function addresses the need for individuals to have private spaces where they can express feelings and emotions. This includes the ability to relax and engage in personal reflection, which contributes to mental well-being.
+
+3. **Self-Evaluation**: The third function focuses on the need for individuals to reflect on themselves and their choices in a private context. This introspection is important for personal growth and for understanding one's values and beliefs.
+
+4. **Limited Control**: Finally, this function pertains to the ability of individuals to control their personal information and how it is shared with others. It underlines the necessity of having agency over who accesses private data and for what purposes.
+
+The **Supreme Court's position** on privacy has evolved over time and often intersects with these functions. Cases such as *Griswold v. Connecticut* established the right to marital privacy, underscoring personal autonomy and emotional release. The decision in *Roe v. Wade* further highlighted personal autonomy and limited control, recognizing a woman's right to privacy concerning her body and reproductive choices. More recently, in cases like *Carpenter v. United States*, the court has addressed the limited control individuals have over their digital information, aligning with Westin’s notion of limited control over personal data.
+
+In summary, Westin's functions of privacy—personal autonomy, emotional release, self-evaluation, and limited control—are reflected in the Supreme Court's rulings, which safeguard individual liberties and recognize the importance of privacy in democratic society.
